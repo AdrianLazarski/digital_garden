@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Aktualnie opracowywane.md",
+                "file": "04 Źródła/Berkhof Louis, Podręcznik doktryny chrześcijańskiej.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Aktualnie opracowywane"
+              "title": "Berkhof Louis, Podręcznik doktryny chrześcijańskiej"
             }
           },
           {
@@ -175,8 +175,7 @@
               "title": "Stan prac – metafizyka"
             }
           }
-        ],
-        "currentTab": 6
+        ]
       }
     ],
     "direction": "vertical"
@@ -252,7 +251,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Stan prac – metafizyka.md",
+                "file": "04 Źródła/Berkhof Louis, Podręcznik doktryny chrześcijańskiej.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -378,15 +377,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d7de062e9d88c76c",
+  "active": "a3e60a0b1954b720",
   "lastOpenFiles": [
-    "07 Language lab/English grammar.md",
+    "Aktualnie opracowywane.md",
+    "03 Atomy/Realizm.md",
     "Stan prac – metafizyka.md",
+    "07 Language lab/English grammar.md",
     "Epistemologia – propozycja list.md",
     "03 Atomy/Sąd egzystencjalny.md",
     "Stan prac – epistemologia.md",
-    "Aktualnie opracowywane.md",
-    "03 Atomy/Realizm.md",
     "04 Źródła/Nieznański Edward, Elementy filozofii teoretycznej.md",
     "03 Atomy/Pluralizm ontologiczny.md",
     "03 Atomy/Panenteizm.md",
