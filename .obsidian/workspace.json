@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "04 Źródła/Berkhof Louis, Podręcznik doktryny chrześcijańskiej.md",
+                "file": "Aktualnie opracowywane.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Berkhof Louis, Podręcznik doktryny chrześcijańskiej"
+              "title": "Aktualnie opracowywane"
             }
           },
           {
@@ -175,7 +175,8 @@
               "title": "Stan prac – metafizyka"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -251,7 +252,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "04 Źródła/Berkhof Louis, Podręcznik doktryny chrześcijańskiej.md",
+                "file": "03 Atomy/Realizm.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -377,10 +378,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a3e60a0b1954b720",
+  "active": "359098ea38028652",
   "lastOpenFiles": [
-    "Aktualnie opracowywane.md",
+    "02 MOC/MOC Filozofia/MOC Nurty metafizyki.md",
     "03 Atomy/Realizm.md",
+    "Aktualnie opracowywane.md",
+    "04 Źródła/Berkhof Louis, Podręcznik doktryny chrześcijańskiej.md",
     "Stan prac – metafizyka.md",
     "07 Language lab/English grammar.md",
     "Epistemologia – propozycja list.md",
@@ -399,11 +402,9 @@
     "03 Atomy/Problem punktu wyjścia metafizyki.md",
     "03 Atomy/Zasada racji dostatecznej.md",
     "03 Atomy/Problem pierwszych zasad.md",
-    "02 MOC/MOC Filozofia/MOC Nurty metafizyki.md",
     "05 Osoby/Arystoteles.md",
     "Sofiofilia/Scenariusze/Odc. Platon.md",
     "Sofiofilia/Scenariusze/Odc. Arystoteles.md",
-    "04 Źródła/Berkhof Louis, Podręcznik doktryny chrześcijańskiej.md",
     "Bez nazwy.canvas",
     "04 Źródła/Rand Ayn, Introduction to the objectivist epistemology.md",
     "nazwy_notatek.txt",
