@@ -181,7 +181,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01 Input/!!Random/Redakcyjne zalecenia P.K..md",
+                "file": "03 Atomy/Podatek liniowy.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -196,7 +196,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Redakcyjne zalecenia P.K."
+              "title": "Podatek liniowy"
             }
           }
         ],
@@ -234,7 +234,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "sąd egzystencjalny",
+                "query": "progresywn",
                 "matchingCase": false,
                 "explainSearch": true,
                 "collapseAll": false,
@@ -255,7 +255,8 @@
               "title": "Ulubione"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -276,7 +277,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "01 Input/!!Random/Redakcyjne zalecenia P.K..md",
+                "file": "03 Atomy/Podatek liniowy.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -404,6 +405,9 @@
   },
   "active": "e000919369c59610",
   "lastOpenFiles": [
+    "04 Źródła/Skousen Mark, Narodziny współczesnej ekonomii.md",
+    "03 Atomy/Podatek progresywny.md",
+    "01 Input/!!Random/Redakcyjne zalecenia P.K..md",
     "03 Atomy/Realizm.md",
     "02 MOC/MOC Filozofia/MOC Nurty metafizyki.md",
     "Aktualnie opracowywane.md",
@@ -427,10 +431,7 @@
     "03 Atomy/Zasada racji dostatecznej.md",
     "03 Atomy/Problem pierwszych zasad.md",
     "05 Osoby/Arystoteles.md",
-    "Sofiofilia/Scenariusze/Odc. Platon.md",
-    "Sofiofilia/Scenariusze/Odc. Arystoteles.md",
     "Bez nazwy.canvas",
-    "04 Źródła/Rand Ayn, Introduction to the objectivist epistemology.md",
     "nazwy_notatek.txt",
     "04 Źródła/Niepotwierdzony 938123.crdownload",
     "04 Źródła/The Disorder of Things Metaphysical Foundations of the Disunity of Science (John Dupré).pdf",
