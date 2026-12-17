@@ -174,9 +174,33 @@
               "icon": "lucide-file",
               "title": "Stan prac – metafizyka"
             }
+          },
+          {
+            "id": "e000919369c59610",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01 Input/!!Random/Redakcyjne zalecenia P.K..md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Redakcyjne zalecenia P.K."
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -252,7 +276,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "03 Atomy/Realizm.md",
+                "file": "01 Input/!!Random/Redakcyjne zalecenia P.K..md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -378,10 +402,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "359098ea38028652",
+  "active": "e000919369c59610",
   "lastOpenFiles": [
-    "02 MOC/MOC Filozofia/MOC Nurty metafizyki.md",
     "03 Atomy/Realizm.md",
+    "02 MOC/MOC Filozofia/MOC Nurty metafizyki.md",
     "Aktualnie opracowywane.md",
     "04 Źródła/Berkhof Louis, Podręcznik doktryny chrześcijańskiej.md",
     "Stan prac – metafizyka.md",
