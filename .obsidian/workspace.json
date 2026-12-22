@@ -351,7 +351,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "02 MOC/MOC Filozofia/MOC Filozofowie żydowscy.md",
+                "file": "Excalidraw/Drawing 2026-12-22 16.47.21.excalidraw.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -359,7 +359,8 @@
               "title": "Łącza wychodzące"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       },
       {
         "id": "d265702fc91191e6",
@@ -417,6 +418,12 @@
   },
   "active": "a0ecb3de76ecd037",
   "lastOpenFiles": [
+    "Excalidraw/Scripts/Downloaded/Change shape of selected elements.svg",
+    "Excalidraw/Scripts/Downloaded/Change shape of selected elements.md",
+    "Excalidraw/Scripts/Downloaded/Boolean Operations.svg",
+    "Excalidraw/Scripts/Downloaded/Boolean Operations.md",
+    "Excalidraw/Scripts/Downloaded",
+    "Excalidraw/Scripts",
     "03 Atomy/Podatek liniowy.md",
     "Excalidraw/Drawing 2026-12-22 16.47.21.excalidraw.md",
     "Excalidraw",
@@ -441,9 +448,6 @@
     "04 Źródła/Stróżewski Władysław, Ontologia.md",
     "03 Atomy/Platonizm (stanowisko).md",
     "03 Atomy/Filozofia pierwsza.md",
-    "03 Atomy/Problem możliwości metafizyki.md",
-    "03 Atomy/Problem punktu wyjścia metafizyki.md",
-    "03 Atomy/Zasada racji dostatecznej.md",
     "Bez nazwy.canvas",
     "nazwy_notatek.txt",
     "04 Źródła/Niepotwierdzony 938123.crdownload",
@@ -460,9 +464,6 @@
     "07 Language lab/02 Atomy angielski/załączniki/Reported speech.webp",
     "06 Bazy danych/C Sharp baza.base",
     "04 Źródła/załączniki/Wskaźnik cen nieruchomości.webp",
-    "04 Źródła/załączniki/Ciąg niemalejący.webp",
-    "04 Źródła/załączniki/~$onia recenzja.docx",
-    "04 Źródła/załączniki/Agonia recenzja.docx",
-    "02 MOC/MOC Logika"
+    "04 Źródła/załączniki/~$onia recenzja.docx"
   ]
 }
