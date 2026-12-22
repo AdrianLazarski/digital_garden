@@ -198,21 +198,9 @@
               "icon": "lucide-file",
               "title": "Podatek liniowy"
             }
-          },
-          {
-            "id": "260a9e17c3e02b84",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Excalidraw/Drawing 2026-12-22 17.39.20.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Drawing 2026-12-22 17.39.20.excalidraw"
-            }
           }
         ],
-        "currentTab": 8
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -426,10 +414,10 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "260a9e17c3e02b84",
+  "active": "e000919369c59610",
   "lastOpenFiles": [
-    "03 Atomy/Podatek liniowy.md",
     "Excalidraw/Drawing 2026-12-22 17.39.20.excalidraw.md",
+    "03 Atomy/Podatek liniowy.md",
     "Excalidraw/Drawing 2026-12-22 16.47.21.excalidraw.md",
     "Excalidraw/my-obsidian-library.excalidrawlib",
     "Excalidraw/Libraries/local-library.excalidrawlib",
