@@ -358,9 +358,19 @@
               "icon": "links-going-out",
               "title": "Łącza wychodzące"
             }
+          },
+          {
+            "id": "03ef47a72a351423",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw-sidepanel",
+              "state": {},
+              "icon": "excalidraw-icon",
+              "title": "Excalidraw Sidepanel"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       },
       {
         "id": "d265702fc91191e6",
@@ -418,15 +428,23 @@
   },
   "active": "a0ecb3de76ecd037",
   "lastOpenFiles": [
+    "Excalidraw/forms.excalidrawlib",
+    "Excalidraw/Niepotwierdzony 414761.crdownload",
+    "Excalidraw/dashboard-charts.excalidrawlib",
+    "Excalidraw/Niepotwierdzony 984017.crdownload",
+    "Excalidraw/logic-gates.excalidrawlib",
+    "Excalidraw/Niepotwierdzony 761283.crdownload",
+    "Excalidraw/macroeconomics.excalidrawlib",
+    "Excalidraw/Niepotwierdzony 640294.crdownload",
+    "Excalidraw/data-viz.excalidrawlib",
+    "Excalidraw/Niepotwierdzony 542423.crdownload",
+    "Excalidraw/coordinates.excalidrawlib",
     "Excalidraw/Scripts/Downloaded/Change shape of selected elements.svg",
     "Excalidraw/Scripts/Downloaded/Change shape of selected elements.md",
     "Excalidraw/Scripts/Downloaded/Boolean Operations.svg",
     "Excalidraw/Scripts/Downloaded/Boolean Operations.md",
-    "Excalidraw/Scripts/Downloaded",
-    "Excalidraw/Scripts",
-    "03 Atomy/Podatek liniowy.md",
     "Excalidraw/Drawing 2026-12-22 16.47.21.excalidraw.md",
-    "Excalidraw",
+    "03 Atomy/Podatek liniowy.md",
     "04 Źródła/Skousen Mark, Narodziny współczesnej ekonomii.md",
     "03 Atomy/Podatek progresywny.md",
     "01 Input/!!Random/Redakcyjne zalecenia P.K..md",
@@ -449,11 +467,6 @@
     "03 Atomy/Platonizm (stanowisko).md",
     "03 Atomy/Filozofia pierwsza.md",
     "Bez nazwy.canvas",
-    "nazwy_notatek.txt",
-    "04 Źródła/Niepotwierdzony 938123.crdownload",
-    "04 Źródła/The Disorder of Things Metaphysical Foundations of the Disunity of Science (John Dupré).pdf",
-    "04 Źródła/Niepotwierdzony 6501.crdownload",
-    "04 Źródła/Niepotwierdzony 149049.crdownload",
     "07 Language lab/02 Atomy angielski/załączniki/Reported speech-7.webp",
     "07 Language lab/02 Atomy angielski/załączniki/Reported speech-6.webp",
     "07 Language lab/02 Atomy angielski/załączniki/Reported speech-5.webp",
@@ -461,9 +474,6 @@
     "07 Language lab/02 Atomy angielski/załączniki/Reported speech-3.webp",
     "07 Language lab/02 Atomy angielski/załączniki/Reported speech-2.webp",
     "07 Language lab/02 Atomy angielski/załączniki/Reported speech-1.webp",
-    "07 Language lab/02 Atomy angielski/załączniki/Reported speech.webp",
-    "06 Bazy danych/C Sharp baza.base",
-    "04 Źródła/załączniki/Wskaźnik cen nieruchomości.webp",
-    "04 Źródła/załączniki/~$onia recenzja.docx"
+    "07 Language lab/02 Atomy angielski/załączniki/Reported speech.webp"
   ]
 }
