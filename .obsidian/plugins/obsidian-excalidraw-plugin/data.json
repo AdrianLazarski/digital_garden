@@ -1113,9 +1113,9 @@
     "filters": [
       "framework",
       "icon",
-      "lucide",
       "drawing",
-      "stencil"
+      "stencil",
+      "lucide"
     ]
   },
   "width": "400",
