@@ -39,6 +39,7 @@
   "quality": 100,
   "colorDepth": 1,
   "pngquantQuality": "65-80",
+  "pngquantExecutablePath": "",
   "ffmpegExecutablePath": "",
   "ffmpegCrf": 23,
   "ffmpegPreset": "medium",
@@ -216,8 +217,14 @@
   },
   "resizeCursorLocation": "none",
   "dropPasteCursorLocation": "back",
+  "enableDropPaste": true,
+  "enableDropPasteConversion": true,
   "neverProcessFilenames": "",
   "modalBehavior": "never",
+  "singleImageModalSettings": {
+    "revertToOriginalIfLarger": false,
+    "minimumCompressionSavingsInKB": 30
+  },
   "ProcessCurrentNoteconvertTo": "webp",
   "ProcessCurrentNotequality": 0.75,
   "ProcessCurrentNoteResizeModalresizeMode": "None",
@@ -228,6 +235,8 @@
   "ProcessCurrentNoteEnlargeOrReduce": "Always",
   "ProcessCurrentNoteSkipFormats": "tif,tiff,heic",
   "ProcessCurrentNoteIgnoreFolders": "",
+  "ProcessCurrentNoteRevertToOriginalIfLarger": false,
+  "ProcessCurrentNoteMinimumCompressionSavingsInKB": 30,
   "ProcessAllVaultconvertTo": "webp",
   "ProcessAllVaultquality": 0.75,
   "ProcessAllVaultResizeModalresizeMode": "None",
@@ -237,6 +246,8 @@
   "ProcessAllVaultEnlargeOrReduce": "Always",
   "ProcessAllVaultSkipFormats": "",
   "ProcessAllVaultskipImagesInTargetFormat": false,
+  "ProcessAllVaultRevertToOriginalIfLarger": false,
+  "ProcessAllVaultMinimumCompressionSavingsInKB": 30,
   "annotationPresets": {
     "drawing": [
       {
@@ -322,6 +333,7 @@
   },
   "enableContextMenu": true,
   "showSpaceSavedNotification": true,
+  "metadataMode": "keep-all",
   "revertToOriginalIfLarger": false,
   "minimumCompressionSavingsInKB": 30,
   "enableImageCaptions": true,

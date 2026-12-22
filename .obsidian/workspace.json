@@ -198,9 +198,21 @@
               "icon": "lucide-file",
               "title": "Podatek liniowy"
             }
+          },
+          {
+            "id": "a0ecb3de76ecd037",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Drawing 2026-12-22 16.47.21.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Drawing 2026-12-22 16.47.21.excalidraw"
+            }
           }
         ],
-        "currentTab": 7
+        "currentTab": 8
       }
     ],
     "direction": "vertical"
@@ -234,7 +246,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "progresywn",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": true,
                 "collapseAll": false,
@@ -255,8 +267,7 @@
               "title": "Ulubione"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -277,7 +288,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "03 Atomy/Podatek liniowy.md",
+                "file": "Excalidraw/Drawing 2026-12-22 16.47.21.excalidraw.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -400,11 +411,15 @@
       "obsidian-bible-reference:Bible Verse Lookup": false,
       "obisidian-note-linker:Note Linker": false,
       "templater-obsidian:Templater": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "e000919369c59610",
+  "active": "a0ecb3de76ecd037",
   "lastOpenFiles": [
+    "03 Atomy/Podatek liniowy.md",
+    "Excalidraw/Drawing 2026-12-22 16.47.21.excalidraw.md",
+    "Excalidraw",
     "04 Źródła/Skousen Mark, Narodziny współczesnej ekonomii.md",
     "03 Atomy/Podatek progresywny.md",
     "01 Input/!!Random/Redakcyjne zalecenia P.K..md",
@@ -429,8 +444,6 @@
     "03 Atomy/Problem możliwości metafizyki.md",
     "03 Atomy/Problem punktu wyjścia metafizyki.md",
     "03 Atomy/Zasada racji dostatecznej.md",
-    "03 Atomy/Problem pierwszych zasad.md",
-    "05 Osoby/Arystoteles.md",
     "Bez nazwy.canvas",
     "nazwy_notatek.txt",
     "04 Źródła/Niepotwierdzony 938123.crdownload",
@@ -450,7 +463,6 @@
     "04 Źródła/załączniki/Ciąg niemalejący.webp",
     "04 Źródła/załączniki/~$onia recenzja.docx",
     "04 Źródła/załączniki/Agonia recenzja.docx",
-    "02 MOC/MOC Logika",
-    "02 MOC/MOC Prawo"
+    "02 MOC/MOC Logika"
   ]
 }
