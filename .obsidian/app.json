@@ -2,5 +2,6 @@
   "alwaysUpdateLinks": true,
   "promptDelete": false,
   "attachmentFolderPath": "./załączniki",
-  "newFileLocation": "current"
+  "newFileLocation": "current",
+  "strictLineBreaks": false
 }

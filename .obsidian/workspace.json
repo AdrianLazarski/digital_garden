@@ -297,16 +297,18 @@
           {
             "id": "0ea9f612283df2d1",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "outline",
               "state": {
-                "file": "Excalidraw/Drawing 2026-12-22 16.47.21.excalidraw.md",
+                "file": "04 Źródła/Gewert, Skoczylas, Analiza matematyczna 1 Definicje, twierdzenia, wzory.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
+              "pinned": true,
               "icon": "lucide-list",
-              "title": "Konspekt"
+              "title": "Konspekt Gewert, Skoczylas, Analiza matematyczna 1 Definicje, twierdzenia, wzory"
             }
           },
           {
@@ -371,8 +373,7 @@
               "title": "Tagi"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       },
       {
         "id": "d265702fc91191e6",
@@ -428,15 +429,17 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "b57d93541faef81d",
+  "active": "0ea9f612283df2d1",
   "lastOpenFiles": [
+    "03 Atomy/Realizm skrajny.md",
+    "Stan prac – metafizyka.md",
+    "04 Źródła/Gewert, Skoczylas, Analiza matematyczna 1 Definicje, twierdzenia, wzory.md",
     "03 Atomy/Ciąg.md",
     "Aktualnie opracowywane.md",
     "03 Atomy/Realizm.md",
     "02 MOC/MOC Filozofia/MOC Nurty metafizyki.md",
     "04 Źródła/Ajdukiewicz Kazimierz, Zagadnienia i kierunki filozofii.md",
     "04 Źródła/Stróżewski Władysław, Ontologia.md",
-    "Stan prac – metafizyka.md",
     "03 Atomy/Podatek liniowy.md",
     "Excalidraw/Drawing 2026-12-22 17.39.20.excalidraw.md",
     "Excalidraw/Drawing 2026-12-22 16.47.21.excalidraw.md",
@@ -466,8 +469,6 @@
     "03 Atomy/Pluralizm ontologiczny.md",
     "03 Atomy/Panenteizm.md",
     "03 Atomy/Panteizm.md",
-    "Sofiofilia/Teorie prawdy.md",
-    "03 Atomy/Realizm skrajny.md",
     "Bez nazwy.canvas",
     "07 Language lab/02 Atomy angielski/załączniki/Reported speech-7.webp",
     "07 Language lab/02 Atomy angielski/załączniki/Reported speech-6.webp",
