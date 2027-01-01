@@ -64,7 +64,9 @@
                 "file": "04 Źródła/Gewert, Skoczylas, Analiza matematyczna 1 Definicje, twierdzenia, wzory.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -222,9 +224,21 @@
               "icon": "lucide-file",
               "title": "Stan prac – metafizyka"
             }
+          },
+          {
+            "id": "12d4a2332e9aa542",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.16.2"
+              },
+              "icon": "lucide-book-up",
+              "title": "Informacje o wersji 1.16.2"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 9
       }
     ],
     "direction": "vertical"
@@ -308,7 +322,7 @@
               },
               "pinned": true,
               "icon": "lucide-list",
-              "title": "Konspekt Gewert, Skoczylas, Analiza matematyczna 1 Definicje, twierdzenia, wzory"
+              "title": "Konspekt: Gewert, Skoczylas, Analiza matematyczna 1 Definicje, twierdzenia, wzory"
             }
           },
           {
@@ -390,7 +404,9 @@
                 "file": "Skróty klawiszowe.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -414,22 +430,21 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "canvas:Utwórz nową tablicę": false,
+      "bases:Utwórz nową bazę danych": false,
       "command-palette:Otwórz paletę poleceń": false,
       "switcher:Otwórz okno szybkiego wyboru": false,
       "graph:Otwórz podgląd grafu": false,
-      "canvas:Stwórz nową tablicę": false,
       "daily-notes:Otwórz dzisiejszy dziennik": false,
       "templates:Wstaw szablon": false,
       "table-editor-obsidian:Advanced Tables Toolbar": false,
-      "bases:Stwórz nową bazę danych": false,
       "obsidian-bible-reference:Bible Verse Lookup": false,
       "obisidian-note-linker:Note Linker": false,
       "templater-obsidian:Templater": false,
-      "obsidian-git:Open Git source control": false,
-      "obsidian-excalidraw-plugin:New drawing": false
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0ea9f612283df2d1",
+  "active": "12d4a2332e9aa542",
   "lastOpenFiles": [
     "03 Atomy/Realizm skrajny.md",
     "Stan prac – metafizyka.md",
